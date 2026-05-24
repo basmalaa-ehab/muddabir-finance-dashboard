@@ -1,0 +1,234 @@
+/* 
+/* secreen-sm */
+/* @media screen and (min-width: 640px ){
+     .w-sm-50{ width: 50%; } 
+
+     .w-sm-33{ width: 33.3%; }
+
+      .w-sm-25{ width: 25%; } 
+
+      .w-sm-16{ width: 16.66%; }
+  } */
+
+/* md screens */
+/* @media screen and (min-width: 768px )
+      
+       { .w-md-100{ width: 100%; }
+
+       .w-md-50{ width: 50%; }
+
+        .w-md-33{ width: 33.3%; } 
+
+        .w-md-25{ width: 25%; }  
+} */
+
+/* lg screens */
+/* @media screen and (min-width: 1024px )
+      
+       { .w-lg-100{ width: 100%; }
+
+       .w-lg-50{ width: 50%; }
+
+        .w-lg-33{ width: 33.3%; } 
+
+        .w-lg-25{ width: 25%; }  
+} */
+
+/* xl screens */
+/* @media screen and (min-width: 1280px )
+      
+       { .w-xl-100{ width: 100%; }
+
+       .w-xl-50{ width: 50%; }
+
+        .w-xl-33{ width: 33.3%; } 
+
+        .w-xl-25{ width: 25%; }  
+} */
+
+/* 2xl screens */
+/* @media screen and (min-width: 1536px )
+      
+       { .w-2xl-100{ width: 100%; }
+
+       .w-2xl-50{ width: 50%; }
+
+        .w-2xl-33{ width: 33.3%; } 
+
+        .w-2xl-25{ width: 25%; }  
+} */
+
+/*         
+@media screen and (max-width: 2000px) {
+  body { background: red; }
+} */
+
+/* =======start sidebar======= */
+@media screen and (max-width: 1284px) {
+  .side-bar-links ul li a {
+    display: none;
+  }
+  .side-bar-text {
+    display: none;
+  }
+  .side-bar .quick-action ul li button span {
+    display: none;
+  }
+  .side-bar .quick-action h3 {
+    display: none;
+  }
+
+  aside {
+    width: 80px !important;
+    transition: width 0.3s ease;
+  }
+  aside::-webkit-scrollbar {
+    display: none;
+  }
+
+  .side-bar-links {
+    overflow: hidden;
+  }
+
+  .side-bar-links ul li,
+  .side-bar .quick-action li {
+    justify-content: center;
+    margin-inline: auto;
+    width: auto;
+    height: auto;
+  }
+
+  .side-bar-links span,
+  .side-bar .quick-action i {
+    margin: 0;
+    text-align: center;
+  }
+  .side-bar-head .first-icon {
+    width: 2.4rem;
+    height: 2.4rem;
+    padding: 10px 6px;
+  }
+
+  .side-bar {
+    align-items: center;
+    overflow: hidden;
+    width: 70px !important;
+    scrollbar-width: none;
+  }
+
+  .side-bar::-webkit-scrollbar {
+    display: none;
+  }
+  .side-bar-links li.first-child {
+    background: none;
+    border: none;
+  }
+
+  .side-bar-links li.first-child span {
+    background-color: #eff6ff;
+    border: 1px solid #dbeafe;
+    color: #2252e8;
+    border-radius: 8px;
+    padding: 0.625rem;
+  }
+  .side-bar-links li span {
+    transition: all 0.3s ease;
+    color: #2252e8;
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  .side-bar-links ul li:hover {
+    background: none;
+  }
+
+  .side-bar-links ul li span:hover {
+    background-color: #eff6ff;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  aside {
+    display: none;
+  }
+}
+@media screen and (max-width: 800px) {
+  .header-content {
+    width: 100%;
+  }
+}
+
+/* =======end sidebar======= */
+
+/* ====start nav====== */
+@media screen and (max-width: 800px) {
+  header {
+    width: 100% !important;
+    display: flex;
+    flex-direction: column;
+    /* border-radius: 15px ; */
+    /* height: fit-content; */
+  }
+  .invoices .card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 1030px) {
+  main {
+    /* padding: 1.25rem; */
+    height: 100vh;
+    padding-inline: 0.9375rem;
+    /* margin-right: .625rem; */
+    width: calc(100% - 17vw);
+    overflow-y: scroll;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1.2fr 0.8fr 1fr 1fr 1fr 1fr 1fr; */
+    gap: 10px 10px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "header header"
+      "invoices invoices"
+      "recent-activities income-vs-expenses"
+      "  table table"
+      "  table table"
+      "monthly-bills lower-section "
+      "budget-overviews     credit-section"
+      "budget-overviews  credit-section"
+      "budget-overviews    credit-section";
+  }
+}
+
+@media screen and (max-width: 760px) {
+  main {
+ 
+    height: 100vh;
+    padding-inline: 0.9375rem;
+    width: calc(100% - 17vw);
+    overflow-y: scroll;
+    display: grid;
+    grid-template-columns: 1fr;
+
+    gap: 10px 10px;
+    grid-auto-flow: row;
+    /* grid-template-areas:
+      "header "
+      "invoices"
+      "invoices"
+      "recent-activities"
+      "table"
+      "income-vs-expenses"
+      "monthly-bills"
+      "budget-overviews"
+      "income-vs-expenses"
+      "credit-section";
+  } */
+     flex-direction: column;
+  gap: .625rem;
+display: flex;
+  width: 100%;
+  }
+}
